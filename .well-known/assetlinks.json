@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.florinree.twa",
+    "sha256_cert_fingerprints": ["5C:B2:1E:71:3D:91:6B:2C:86:EB:A6:A6:15:AC:2C:64:42:30:7C:63:6C:33:ED:2D:18:26:92:1C:F0:03:0C:3C"]
+  }
+}]
